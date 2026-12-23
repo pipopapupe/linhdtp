@@ -24,9 +24,9 @@ jobs:
       - name: Unpack static portfolio
         run: |
           mkdir -p _site
-          unzip -q portfolio-root.zip -d _site
-          unzip -q portfolio-docs-1.zip -d _site
-          unzip -q portfolio-docs-2.zip -d _site
+          unzip -oq portfolio-root.zip -d _site
+          unzip -oq portfolio-docs-1.zip -d _site
+          unzip -oq portfolio-docs-2.zip -d _site
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
